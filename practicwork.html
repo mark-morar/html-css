@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Information</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .text-content {
+            padding: 20px;
+        }
+        .image-content {
+            text-align: center;
+        }
+        .image-content img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .caption {
+            font-size: 14px;
+            color: #555;
+        }
+        @media (min-width: 800px) {
+            .container {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+            .text-content {
+                flex: 1;
+            }
+            .image-content {
+                flex: 1;
+                padding-left: 20px;
+            }
+        }
+        @media (max-width: 800px) {
+            .container {
+                max-width: 90%;
+            }
+        }
+        @media (max-width: 600px) {
+            .text-content, .image-content {
+                padding: 10px;
+            }
+            .caption {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="text-content">
+            <h1>Cat</h1>
+            <p>The cat (<i>Felis catus</i>) is a small carnivorous mammal. It is the only domesticated species in the family Felidae...</p>
+            <p>Cats are similar in anatomy to other felid species, with a strong flexible body, quick reflexes...</p>
+            <p>Female domestic cats can have litters from spring to late autumn...</p>
+        </div>
+        <div class="image-content">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlVTWL4dqk9ZokaiRQe0kdV3_dNvkB7A3xTw&s" alt="Cat Images">
+            <p class="caption">A tabby cat in snowy weather</p>
+        </div>
+    </div>
+</body>
+</html>

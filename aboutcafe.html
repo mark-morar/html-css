@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+          body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+          }
+
+          header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-image: url(https://t3.ftcdn.net/jpg/02/69/01/66/360_F_269016655_I1w1sr0w5xqR4M6uaWbKcqEDK6v0zPr8.jpg);
+            background-repeat: no-repeat;
+            background-size: 100% ;
+            color: white;
+            height:700px;
+        }
+
+          .logo {
+            font-size: 20px;
+            font-weight: bold;
+            padding-top: 500px;
+            width: 400px;
+            margin-right: -500px;
+        }
+
+
+        nav a{
+            font-size: 30px;
+            gap:10px;
+        }
+
+        nav{
+            margin-left: 60%;
+            padding-top:500px;
+            margin-right: 60px;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .container {
+    width: 100%;
+    margin: auto;
+}
+
+    .p1 {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin:30px 25%;
+   color: #969696;
+}
+
+
+    #about {
+    text-align: center;
+    padding: 50px 0;
+}
+
+    #about h2{
+        display: flex;
+            align-items: center;
+            justify-content: center;
+        color: rgb(115, 115, 115);
+        margin: 30px;
+    }
+
+    .team {
+    display: flex;
+    justify-content: space-between;
+    gap:40px;
+}
+
+    .member {
+    width: 25%;
+    background: #f4f4f4;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+    .member img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+    .member h3{
+    color: rgb(136, 136, 252) ;
+    font-size:larger;
+    padding-top: 10px;
+    font-weight: bold;
+}
+
+    .p-1{
+    color:#a91e7b;
+}
+
+    .member img{
+    height: 400px;
+    width:200px;
+}
+
+
+    #info-section {
+    padding: 40px 0;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+    .info {
+    width: 30%;
+    display: inline-block;
+    margin: 0 10px;
+}
+
+    .info p{
+    text-align: center;
+    margin: 10px;
+    width:300px;
+}
+
+    .info img{
+    height: 200px;
+    width:200px;
+}
+
+    .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: blue;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+    .btn.green { background: green; }
+    .btn.red { background: red; }
+
+    #history {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    width: 100%;
+    background-color: #f6f6f6;
+}
+
+    .p-2{
+            text-align: left;
+            margin-right: 60px;
+            font-size: 20px;
+        }
+
+    #history h2{
+            text-align:left;
+            font-weight: bold;
+            color:rgb(138, 138, 248);
+            font-size: 2rem;
+            margin-bottom: 100px;
+        }
+
+    #history img{
+      height: 100%;
+      width: 100%;
+        }
+
+    #booking h2{
+        color: #6e6e6e;
+        margin: 30px;
+    }
+
+    @media (max-width: 1024px) {
+    header {
+        text-align: center;
+        padding: 40px 10px;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    .team, #info-section {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .p1, .p-2 {
+        max-width: 90%;
+    }
+    .member {
+        width: 90%;
+    }
+    .info {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    nav ul {
+        flex-direction: column;
+    }
+    .p-2 {
+        text-align: center;
+        padding: 10px;
+    }
+    .info, .member {
+        width: 100%;
+    }
+    #history img {
+        max-width: 100%;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <header>
+    <div class="logo"><h1>Simple House</h1></div>
+    <nav>
+        <ul>
+            <li><a href="test.html">Home</a></li>
+            <li><a href="aboutcafe.html">About</a></li>
+            <li><a href="contactcafe.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section id="about">
+        <div class="container">
+            <h2>About Our Cafe</h2>
+            <p class="p1">Our menu features a variety of coffees, including classic espressos and cappuccinos, as well as modern interpretations of coffee favorites. We also offer freshly brewed tea, sweet desserts, and snacks that go great with your coffee.</p>
+
+            <div class="team">
+                <div class="member">
+                    <img src="https://templatemo.com/templates/templatemo_539_simple_house/img/about-01.jpg" alt="Jennifer Soft">
+                    <h3>Jennifer Soft</h3>
+                    <p class="p-1">Founder and CEO</p>
+                    <p>Vivamus cursus leo nec sem feugiat sagittis...</p>
+                </div>
+                <div class="member">
+                    <img src="https://i.pinimg.com/736x/5f/9c/91/5f9c91fc2df3edb394de5aa2dd51e408.jpg" alt="Daisy Walker">
+                    <h3>Daisy Walker</h3>
+                    <p class="p-1">Executive Chef</p>
+                    <p>Praesent non vulputate elit...</p>
+                </div>
+                <div class="member">
+                    <img src="https://plus.unsplash.com/premium_photo-1661598698395-d712987a2a93?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y2FmZSUyMG93bmVyfGVufDB8fDB8fHww" alt="Florence Nelson">
+                    <h3>Florence Nelson</h3>
+                    <p class="p-1">Kitchen Manager</p>
+                    <p>Aenean sapien sem...</p>
+                </div>
+                <div class="member">
+                    <img src="https://st.depositphotos.com/1017986/58784/i/450/depositphotos_587844652-stock-photo-cooking-culinary-people-concept-happy.jpg" alt="Valentina Martin">
+                    <h3>Valentina Martin</h3>
+                    <p class="p-1">Culinary Director</p>
+                    <p>Praesent non vulputate elit...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking">
+        <div class="container my-4">
+            <h2>Room Reservation</h2>
+            <div id="carouselExample" class="carousel slide" data-ride="carousel">
+                <ol class="carousel-indicators">
+                    <li data-target="#slides" data-slide-to="0" class="active"></li>
+                    <li data-target="#slides" data-slide-to="1"></li>
+                    <li data-target="#slides" data-slide-to="2"></li>
+                </ol>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://t3.ftcdn.net/jpg/03/24/54/32/360_F_324543250_PZe6n442krQsG3rMsmgVnyLXzBQA2UHH.jpg" class="d-block w-100" alt="Місто 1">
+                        <div class="carousel-caption  bg-opacity-50">
+                            <h5>Room №1</h5>
+                            <p>This room costs 600$</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2FmZSUyMGludGVyaW9yfGVufDB8fDB8fHww" class="d-block w-100" alt="Місто 2">
+                        <div class="carousel-caption bg-opacity-50">
+                            <h5>Room №2</h5>
+                            <p>This room costs 300$.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://5.imimg.com/data5/IW/RW/WI/SELLER-50405703/cafe-interior-design-500x500.jpg" class="d-block w-100" alt="Місто 3">
+                        <div class="carousel-caption bg-opacity-50">
+                            <h5>Room №3</h5>
+                            <p>This room costs 250$.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-target="#carouselExample" data-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-target="#carouselExample" data-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="info-section">
+        <div class="container">
+            <div class="info">
+                <img src="https://media.istockphoto.com/id/1181901560/vector/black-chilli-pepper-icon-template-color-editable-jalapeno-or-chilli-peppers-symbol-vector.jpg?s=612x612&w=0&k=20&c=j--BzosBdi9nN0ET5BtkEPe6Dm_37NbbIvjHMNQt-_k=" alt="">
+                <p>Donec sed orci fermentum, convallis lacus id, tempus elit. Sed eu neque accumsan, porttitor arcu a, interdum est. Donec in risus eu ante.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+            <div class="info">
+                <img src="https://d1nhio0ox7pgb.cloudfront.net/_img/o_collection_png/green_dark_grey/512x512/plain/plant.png" alt="">
+                <p>Maecenas pretium rutrum molestie. Duis dignissim egestas turpis sit. Nam sed suscipit odio. Morbi in dolor finibus, consequat nisl eget.</p>
+                <a href="#" class="btn green">Read More</a>
+            </div>
+            <div class="info">
+                <img src="https://d1nhio0ox7pgb.cloudfront.net/_img/o_collection_png/green_dark_grey/512x512/plain/cocktail.png" alt="">
+                <p>Morbi in dolor finibus, consequat nisl eget, pretium nunc. Maecenas pretium rutrum molestie. Duis dignissim egestas turpis sit.</p>
+                <a href="#" class="btn red">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="history">
+        <div class="container">
+            <h2 class="h-3">History of our cafe</h2>
+            <p class="p-2">Sed ligula risus, interdum aliquet imperdiet sit amet, auctor sit amet justo. Maecenas posuere lorem id augue interdum vehicula. Praesent sed leo eget libero ultricies congue.<br><br>
+
+                Redistributing this template as a downloadable ZIP file on any template collection site is strictly prohibited. You will need to contact TemplateMo for additional permissions about our templates. Thank you.</p>
+        </div>
+        <img src="https://templatemo.com/templates/templatemo_539_simple_house/img/about-06.jpg" alt="" class="imghistori">
+    </section>
+</main>
+
+<footer class="bg-dark text-white py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <h5>Contacts</h5>
+                <p>Email: example@mail.com</p>
+                <p>Тел: +380 12 345 67 89</p>
+            </div>
+            <div class="col-md-4">
+                <h5>Mesengers</h5>
+                <p><a href="#" class="text-white">Facebook</a></p>
+                <p><a href="#" class="text-white">Instagram</a></p>
+            </div>
+            <div class="col-md-4">
+                <h5>Public initiative
+                    © 2017-2025 TM "YO"</h5>
+                <p><a href="#" class="text-white"></a>For questions about advertising placement, accommodation facilities and other types of services, as well as cooperation issues, please contact us at a time convenient for you.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+</body>
+</html>

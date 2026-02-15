@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+    <html lang="uk">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Замовлення суші</title>
+       <style>
+   
+   
+   
+   body {
+        font-family: Arial, sans-serif;
+        background-color: #f8f8f8;
+        margin:0;
+        padding: 20px;
+    }
+    
+    .container {
+        width: 50%;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    
+    h1 {
+        text-align: center;
+        color: #333;
+    }
+    
+    form {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    label {
+        margin-top: 10px;
+        font-weight: bold;
+    }
+    
+    input, select, textarea {
+        margin-top: 5px;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    
+    .radio-group {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+    }
+    
+    button {
+        margin-top: 15px;
+        padding: 10px;
+        background-color: #ff6347;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    
+    button:hover {
+        background-color: #e5533d;
+    }
+    
+    
+       </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Форма замовлення суші</h1>
+            <form>
+                <label for="name">Ім'я:</label>
+                <input type="text" id="name" name="name">
+    
+                <label for="address">Адреса:</label>
+                <input type="text" id="address" name="address">
+    
+                <label for="phone">Телефон:</label>
+                <input type="tel" id="phone" name="phone">
+    
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+    
+                <label for="chopsticks-count">Кількість паличок:</label>
+                <input type="number" id="chopsticks-count" name="chopsticks-count" min="1">
+    
+                <label>Вид паличок:</label>
+                <div class="radio-group">
+                    <input type="radio" id="regular" name="chopsticks-type" value="regular">
+                    <label for="regular">Звичайні</label>
+                    <input type="radio" id="training" name="chopsticks-type" value="training">
+                    <label for="training">Навчальні</label>
+                </div>
+    
+                <label for="sushi-list">Список для вибору суші:</label>
+                <select id="sushi-list" name="sushi-list">
+                    <option value="rolls">Роли</option>
+                    <option value="nigiri">Нігірі</option>
+                    <option value="sashimi">Сашимі</option>
+                    <option value="maki">Макі</option>
+                </select>
+    
+                <label>Чи потрібні серветки?</label>
+                <input type="checkbox" id="napkins" name="napkins">
+    
+                <label for="comment">Додатковий коментар:</label>
+                <textarea id="comment" name="comment" rows="4"></textarea>
+    
+                <button type="submit">Замовити</button>
+            </form>
+        </div>
+    </body>
+    </html>
+    
+</body>
+</html>

@@ -1,0 +1,50 @@
+body {
+    background: linear-gradient(#001a33, #003366);
+    color: white;
+    font-family: "Segoe UI", sans-serif;
+    text-align: center;
+    overflow: hidden;
+}
+
+.titlu {
+    margin-top: 20px;
+    font-size: 36px;
+}
+
+#gameContainer {
+    position: relative;
+    width: 800px;
+    height: 600px;
+    margin: 20px auto;
+    border: 2px solid white;
+    background: #0d1a2b;
+    overflow: hidden;
+}
+
+#basket {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    width: 120px;
+    height: 50px;
+    margin-left: -60px;
+    background: brown;
+    border-radius: 20px;
+}
+
+.gift {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: red;
+    border-radius: 6px;
+}
+
+button#exitBtn {
+    margin-top: 30px;
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}

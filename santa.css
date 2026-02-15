@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(#013, #024);
+    color: white;
+}
+
+
+.titlu {
+    margin-top: 40px;
+    font-size: 42px;
+    color: #ffdf8c;
+    text-shadow: 0 0 15px red;
+}
+
+.subtitlu {
+    font-size: 22px;
+    margin-bottom: 40px;
+}
+
+
+.jocuri {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.joc {
+    padding: 20px 40px;
+    background: #ff0000cc;
+    border-radius: 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    border: 2px solid white;
+    transition: 0.3s;
+}
+
+.joc:hover {
+    transform: scale(1.15);
+    background: #ffffffbb;
+    color: red;
+}
+
+#snow-container {
+    pointer-events: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 1920px; 
+    height: 1080px;
+    overflow: hidden;
+    z-index: 999;
+}
+
+.snowflake {
+    position: absolute;
+    top: -50px; 
+    color: white;
+    font-size: 20px;
+    opacity: 0.8;
+    user-select: none;
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(1080px); } 
+}
+
+
+.exit-btn {
+    display: block;
+    margin: 30px auto 0 auto;
+    padding: 12px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 12px;
+    border: none;
+    background: #ffcc00;
+    color: #001a33;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.exit-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #fff700;
+}

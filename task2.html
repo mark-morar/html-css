@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body {
+        font-family: Arial, sans-serif;
+        background-color: #f8f8f8;
+        margin:0;
+        padding: 20px;
+       
+    }
+    
+    .container {
+        width: 50%;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+        text-align:left;
+        color: #595858;
+    }
+
+    img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+input{
+        margin-top: 20px;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        width:90%;
+    }
+
+.Userpassword input{
+width:43.5%;
+margin-top:20px;
+}
+
+.Fname input{
+    width:46.2%;
+    margin-top:20px;
+}
+
+.gender-and-data input{
+    width:47.5%;
+    margin-top:20px;
+    
+}
+
+.gender-and-data select{
+    width:47.5%;
+    margin-top:20px;
+    height:33px;
+    border-radius:5px;
+    border: 1px solid #ccc;
+    color: #595858;
+}
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #008CBA;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: center;
+    width: 200px;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #005f73;
+}
+
+.button{
+    text-align: right;
+}
+
+    </style>
+
+<body>
+<div class="container">
+    <form>
+        <div class="titel-1"><h2>Registration form</h2></div>
+        <div class="Username">
+        <label for="name"></label>
+        <img src="https://cdn-icons-png.flaticon.com/512/711/711168.png" alt=""><input type="text" name="userName" id="name" placeholder="Username" >
+</div>
+<div class="Useremail">
+        <label for="email"></label>
+        <img src="https://png.pngtree.com/element_our/md/20180517/md_5afd6888ef987.jpg" alt=""><input type="email" name="userEmail" id="email" placeholder="Email address">
+</div> 
+<div class="Userpassword">
+    <label for="password"></label>
+    <img src="https://cdn-icons-png.flaticon.com/512/2088/2088666.png" alt=""><input type="password" id="password" name="userPassword" placeholder="Password">
+    <label for="conpassword"></label>
+    <input type="password" id="conpassword" name="userconPassword" placeholder="Confirm password">
+</div> 
+
+<div class="titel-2"><h2>Personal details</h2></div>
+<div class="Fname">
+<label for="fname"></label>
+<input type="text" id="fname" name="firstName" placeholder="First name">
+<label for="lname"></label>
+<input type="text" id="lname" name="lastName" placeholder="Last name">
+</div>
+<div class="gender-and-data">
+<label for="gender"></label>
+<select name="userGender" id="gender">
+    <option value="Male">Male</option>
+    <option value="Female">Female</option>
+    <option value="Other">Other</option>
+</select>
+<label for="date"></label>
+<input type="text" id="date" name="userDate" placeholder="mm/dd/yyyy">
+</div>
+<div class="radio-group">
+    <label> I want to receive news and special offers</label>
+        <input type="checkbox" name="news">
+
+    <label>I agree with the Terms and Conditions</label>
+        <input type="checkbox" name="terms" required> 
+</div>
+<hr>
+<div class="button">
+<button type="submit">SUBMIT</button>
+</div>
+    </form>
+    </div>
+</html>

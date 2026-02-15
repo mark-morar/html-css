@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body{
+    margin:0;
+    font-family: sans-serif;
+}
+
+
+header{
+    background-color: #ff6825;
+    text-align: center;
+    height: 150px;
+    padding: 8% 0;
+}
+
+
+h1{
+    margin:0;
+    font-size: 3.5em;
+    text-shadow: 2px 2px 2px rgba(0,0,0,0.4);
+}
+
+header h2{
+    font-size:3rem ;
+    color:#fff;
+    text-shadow: 0px 4px 3px rgba(0, 0, 0, 0.4),
+                 0px 8px 13px rgba(0, 0, 0, 0.1),
+                 0px 18px 23px rgba(0, 0, 0, 0.1);
+     margin: 1.2rem;
+     text-decoration:none ;
+}
+
+h2{
+    text-decoration: underline;
+    text-decoration-style:dotted ;
+    font-family: Cambria, serif;
+}
+
+.half{
+    float: left;
+    width: 47%;
+    padding:  1.5%;
+}
+
+.right-block{
+    float: right;
+    padding: 15px;
+    margin-left: 10px;
+}
+
+.video{
+    background-color: red;
+    width: 20px;
+    height:20px;
+    padding:10px 15px 10px 28px;
+    border-radius: 10px/14px;
+    cursor: pointer;
+}
+
+.play{
+    border: 10px solid transparent;
+    border-left-color:white;
+}
+
+.container::before, .container::after{
+            content: "";
+            display: table;
+        }
+
+.container{
+    max-width:1200px;
+    width:90%;
+    min-width: 768px;
+    margin:auto;
+}
+
+.container::after{
+    clear: both;
+}
+
+.text-center{
+    text-align: center;
+}
+
+
+.course{
+    width: 17%;
+    padding: 1.5%;
+    float: left;
+    margin-bottom: 20px;
+}
+
+.price{
+    text-align: right;
+    font-weight: bold;
+}
+
+.price::before{
+    content: "$";
+}
+
+
+.top{
+    border: 3px double #666;
+    background-color: #ff6825;
+    color:#fff;
+    padding:15px;
+    text-align: center;
+    font-family: Cambria, serif;
+    min-height: 100px;
+    border-top-right-radius: 20px;
+}
+
+
+.red {background-color: #900;}
+        .blue {background-color: #1b3d89;}
+        .violet {background-color: #5a109f;}
+        .green {background-color: #18b430;}
+
+
+
+    .promo{
+        width: 70%;
+        background-color: #ffce00;
+        text-align: left;
+        text-transform: uppercase;
+        border-radius: 0 15px 15px 0;
+        color:#222;
+        font-size: 10px;
+        font-weight: bold;
+        padding: 5px;
+        margin-left: -15px;
+        padding-left: 15px;
+        margin-top: -5px;
+
+    }    
+
+
+    footer{
+            background-color: #ccc;
+            border-top: 2px solid #666;
+        }
+ 
+ 
+        .footer-bottom{
+            background-color: #111;
+            color: #fff;
+            border-top: 2px solid #666;
+        }
+ 
+ 
+        .col{
+            width: 30.33%;
+            padding: 1.5%;
+            float: left;
+        }
+ 
+        ul.unstyled{
+            list-style-type: none;
+            padding: 0;
+            line-height: 170%;
+        }
+ 
+        .text-right{
+            text-align: right;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    
+
+    <header>
+        <div class="container">
+            <h1>Sample page</h1>
+            <h2>with CSS Box model</h2>
+            <p> for students</p>
+        </div>
+    </header>
+
+    <section>
+        <div class="half">
+            <h2>About Us</h2>
+            <div class="right-block">
+                <div class="video">
+                    <div class="play"></div>
+                </div>
+            </div>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Accusamus magnam veniam repellat corporis vero iusto, quo ipsum hic repudiandae eligendi enim sunt, nulla dolore ea aspernatur dolorem cupiditate sapiente temporibus?</p>
+            <p>Vero, voluptatem exercitationem? Modi sequi debitis perferendis rerum, quod natus cupiditate ratione minima excepturi id. Enim, provident consequuntur. Ab labore harum nobis est sint ex ea vero, eaque nulla quidem!</p>
+        </div>
+        <div class="half">
+            <h2>Our mission</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellendus quidem voluptatibus culpa sequi, nam maiores minima ullam labore. Ullam earum quibusdam ipsa voluptatum qui odio saepe eaque, perferendis enim nisi.</p>
+            <p>Asperiores, eum cumque. Animi iusto eius excepturi sint omnis at, nihil molestiae libero ab. Voluptate commodi excepturi molestiae iure eos libero omnis aut, quia est, animi, itaque deserunt minus corporis!</p>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="text-center">Popular Courses</h2>
+        <div class="container">
+            <div class="course">
+                <div class="top">
+                    <div class="promo">Most popular</div>
+                    <h3>Developer</h3>
+                </div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto itaque fugiat perspiciatis.</p>
+                <div class="price">19.99</div>
+            </div>
+            <div class="course">
+                <div class="top red">
+                    <div class="promo">Most popular</div>
+                    <h3>Developer</h3>
+                </div>
+                <p>Inventore modi, velit veritatis vero est ipsum sed laborum cupiditate cumque enim.</p>
+                <div class="price">19.99</div>
+            </div>
+            <div class="course">
+                <div class="top blue">
+                    <div class="promo">Most popular</div>
+                    <h3>Developer</h3>
+                </div>
+                <p>Ullam quo fugiat quasi sit tempore? Vero excepturi veniam blanditiis corrupti quis!</p>
+                <div class="price">19.99</div>
+            </div>
+            <div class="course">
+                <div class="top violet">
+                    <div class="promo">Most popular</div>
+                    <h3>Developer</h3>
+                </div>
+                <p>Labore consequuntur molestias culpa consequatur vel accusantium earum at delectus. Id, ab.</p>
+                <div class="price">19.99</div>
+            </div>
+            <div class="course">
+                <div class="top green">
+                    <div class="promo">Most popular</div>
+                    <h3>Developer</h3>
+                </div>
+                <p>Tenetur doloremque ipsam unde placeat reiciendis minima, minus natus molestias deserunt explicabo!</p>
+                <div class="price">19.99</div>
+            </div>
+        </div>
+    </section>
+  
+    <footer>
+        <div class="container">
+            <div class="col">
+                <h2>Our Courses</h2>
+                <ul class="unstyled">
+                    <li>Lorem ipsum dolor sit.</li>
+                    <li>Vel deserunt illo tenetur?</li>
+                    <li>Cum esse est veniam!</li>
+                    <li>Esse sequi ut optio!</li>
+                </ul>
+            </div>
+            <div class="col">
+                <h2>Our Courses</h2>
+                <ul class="unstyled">
+                    <li>Lorem ipsum dolor sit.</li>
+                    <li>Numquam odio doloremque in.</li>
+                    <li>Nulla odit quis accusamus?</li>
+                    <li>Doloribus provident vel magnam?</li>
+                </ul>
+            </div>
+            <div class="col">
+                <h2>Our Courses</h2>
+                <ul class="unstyled">
+                    <li>Lorem ipsum dolor sit.</li>
+                    <li>Asperiores, minima earum! Doloribus.</li>
+                    <li>Cum minima inventore nam.</li>
+                    <li>Perspiciatis maiores sunt voluptas!</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="half">&copy; 2025 | Simple Page Company &trade;</div>
+                <div class="half text-right">&copy; 2025 | Simple Page Company &trade;</div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testing</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 2000px;
+    background: #1e1e1e;
+    font-family: "Cuprum", sans-serif;
+    scroll-behavior: smooth;
+}
+
+.div_u5 {
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 20px;
+    color: #7722EE;
+    margin-top: 100px;
+}
+
+/* Кнопка "Наверх" */
+.ufive_uptop {
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(45deg, #6a11cb, #2575fc);
+    border: none;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    cursor: pointer;
+    transform: scale(0.8) rotate(-90deg);
+    transition: all 0.6s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+.ufive_uptop:hover {
+    transform: scale(1) rotate(0deg);
+    background: linear-gradient(45deg, #2575fc, #6a11cb);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
+}
+
+.ufive_uptop::before {
+    content: "";
+    position: absolute;
+    top: 22.5px;
+    left: 50%;
+    width: 15px;
+    height: 15px;
+    border-left: 3px solid white;
+    border-bottom: 3px solid white;
+    transform: translateX(-50%) rotate(135deg);
+}
+
+/* Активная кнопка */
+.ufive_upview {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+}
+    </style>
+</head>
+<body>
+    <div class="content">
+        <div class="div_u5">⇓ Пролистайте страницу вниз ⇓</div>
+    </div>
+
+    <button class="ufive_uptop"></button>
+
+    <script src="js/main.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+
+
+    <!-- Аккордеон -->
+<!--<div class="accordion d-flex row row-cols-lg-4" id="accordion">
+    <div class="card">
+        <div class="card-header" id="headOne">
+            <h2 class="mb-0">
+                <button class="btn btn-link btn-block text-left" type="button" data-toggle="collapse" data-target="#itemOne" aria-expanded="true">
+                    Заголовок 1
+                </button>
+            </h2>
+        </div>
+        <div id="itemOne" class="collapse show" aria-labelledby="headOne" data-parent="#accordion">
+            <div class="card-body">
+                Vitae consequuntur possimus libero facere rerum vero consequatur nostrum velit, quas in, placeat distinctio, cum provident nemo aliquam. Asperiores explicabo labore minus.
+            </div>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-header" id="headTwo">
+            <h2 class="mb-0">
+                <button class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#itemTwo" aria-expanded="false" aria-controls="collapseTwo">
+                    Заголовок 2
+                </button>
+            </h2>
+        </div>
+        <div id="itemTwo" class="collapse" aria-labelledby="headTwo" data-parent="#accordion">
+            <div class="card-body">
+                Minima repudiandae porro, est neque unde nostrum obcaecati, dolor cupiditate, exercitationem magnam assumenda! Unde ratione quisquam alias perferendis! Est tenetur facere aliquid?
+            </div>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-header" id="headThree">
+            <h2 class="mb-0">
+                <button class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#itemThree" aria-expanded="false" aria-controls="collapseThree">
+                    Заголовок 3
+                </button>
+            </h2>
+        </div>
+        <div id="itemThree" class="collapse" aria-labelledby="headThree" data-parent="#accordion">
+            <div class="card-body">
+                Pariatur, excepturi. Aut doloremque cupiditate illo excepturi laborum eveniet iure recusandae non quasi harum praesentium vel quas, odit aspernatur minima optio suscipit.
+            </div>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-header" id="headFour">
+            <h2 class="mb-0">
+                <button class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#itemFour" aria-expanded="false" aria-controls="collapseFour">
+                    Заголовок 4
+                </button>
+            </h2>
+        </div>
+        <div id="itemFour" class="collapse" aria-labelledby="headFour" data-parent="#accordion">
+            <div class="card-body">
+                Pariatur, excepturi. Aut doloremque cupiditate illo excepturi laborum eveniet iure recusandae non quasi harum praesentium vel quas, odit aspernatur minima optio suscipit.
+            </div>
+        </div>
+    </div>
+</div>-->
+<!-- /Аккордеон -->
+
+
+<!--<button type="button" class="btn btn-primary" data-toggle="modal" data-target="#modalWindow">
+    Кликни, чтобы увидеть модальное окно
+</button> 
+<div class="modal fade" id="modalWindow" data-backdrop="static" data-keyboard="false" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" >Заголовок модального окна</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+            <p>Основное содержимое модального окна</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Закрыть</button>
+                <button type="button" class="btn btn-primary">Кнопка в подвале</button>
+            </div>
+        </div>
+    </div>
+</div>-->
+
+</body>
+</html>

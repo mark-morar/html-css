@@ -1,0 +1,34 @@
+body {
+    background: linear-gradient(#001a33, #004466);
+    color: white;
+    text-align: center;
+    font-family: "Segoe UI", sans-serif;
+}
+.titlu {
+    margin-top: 20px;
+    font-size: 36px;
+}
+canvas {
+    display: block;
+    margin: 20px auto;
+    background: #002244;
+    border: 2px solid #fff;
+    border-radius: 12px;
+}
+.controls {
+    text-align: center;
+    margin-top: 10px;
+}
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: none;
+    background: #ffcc00;
+    color: #001a33;
+    font-weight: bold;
+}
+button:hover {
+    background: #ffaa00;
+}

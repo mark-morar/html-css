@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive vs Adaptive Design</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0f3d36;
+            color: white;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+        }
+        nav p {
+            color: #b0c4c0;
+        }
+        h1 {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        .meta {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .author {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .avatar img{
+            width: 40px;
+            height: 40px;
+            background-color: #ccc;
+            border-radius: 50%;
+        }
+        a {
+            color: #a0e7e5;
+        }
+        @media (max-width: 500px) {
+            h1 {
+                font-size: 1.5rem;
+            }
+            .meta {
+                display: grid;
+                grid-template-columns: repeat( 2, 1fr);
+                grid-template-rows: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <p>Home / Articles /</p>
+        </nav>
+        <h1>The Difference Between <br> Responsive and <br> Adaptive Design</h1>
+        <div class="meta">
+            <div class="author">
+                <div class="avatar"><img src="data:image/jpeg;base64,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" alt=""></div>
+                <p>Author <br> <strong>Geoff Graham</strong></p>
+            </div>
+            <p>49 Comments <br> <a href="#">Go to comments</a></p>
+            <p>Published <br> <strong>Nov 11, 2018</strong></p>
+            <p>Updated <br> <strong>Nov 17, 2018</strong></p>
+        </div>
+    </div>
+</body>
+</html>

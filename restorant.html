@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple House</title>
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-image: url(https://resizer.otstatic.com/v2/photos/wide-large/5/67910940.jpg);
+            background-repeat: no-repeat;
+            background-size: 100% ;
+            color: white;
+            height:700px;
+           
+        }
+
+        nav a{
+            font-size: 30px;
+            gap:10px;
+        }
+
+        nav{
+            margin-left: 60%;
+            padding-top:500px;
+            margin-right: 60px;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            padding-top: 500px;
+            width: 400px;
+            margin-right: -500px;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        .hero {
+            padding: 50px;
+        }
+        .buttons button {
+            margin: 10px;
+            padding: 10px 20px;
+            border: 1px solid #01b907;
+            background-color: white;
+            color: #167819;
+            cursor: pointer;
+            width:100px;
+            transition: 0.5s ease-in-out;
+        }
+
+        .buttons button:hover{
+            background-color: #167819;
+            color: white;
+            transform: scale(1.3px);
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+            align-items: center;
+            justify-content: center;
+            margin-left: 100px;
+        }
+
+        .menu p{
+            text-align: left;
+            color: #167819;
+        }
+
+        .menu h3{
+            text-align: left;
+            color:#164478;
+        }
+
+        .item {
+            margin: 5px;
+            width: 200px;
+            
+        }
+        .item img {
+            width: 300px;
+            border-radius: 10px;
+            transition: 1s ease-in-out;
+        }
+
+        .item img:hover{
+            transform: scale(1.1);
+            box-shadow: -5px 10px 15px#595959;
+        }
+
+        .info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px;
+            background: #eee;
+        }
+        .text-box {
+            max-width: 400px;
+            text-align: left;
+            margin-right: 20px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            bottom: 0;
+           
+        }
+
+        .info button{
+            height: 40px;
+            width:100px;
+            border:2px solid  #ababab;
+        }
+        
+        .info button:hover{
+            background-color: #5b5b5b;
+            color:#eee;
+        }
+
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        
+        <div class="logo"><h1>Simple House</h1></div>
+        <nav>
+            <ul>
+                <li><a href="restorant.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="galery.html">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Welcome to Simple House</h1>
+            <p>Total 3 HTML pages are included in this template. Header image has a parallax effect.</p>
+            <div class="buttons">
+                <button>Pizza</button>
+                <button>Salad</button>
+                <button>Noodle</button>
+            </div>
+        </section>
+        <section class="menu">
+            <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/01.jpg" alt="Food"><h3>Fusce dictum finibus</h3><p>$45 / $55</p></div>
+            <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/02.jpg" alt="Food"><h3>Aliquam sagittis</h3><p>$65 / $70</p></div>
+            <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/03.jpg" alt="Food"><h3>Sed varius turpis</h3><p>$30.50</p></div>
+            <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/04.jpg" alt="Food"><h3>Aliquam sagittis</h3><p>$25.50</p></div>
+            <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/05.jpg" alt="Food"><h3>Maecenas eget justo</h3><p>$80.25</p></div>
+            <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/06.jpg" alt="Food"><h3>Quisque et felis eros</h3><p>$20 / $40 / $60</p></div>
+            <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/07.jpg" alt="Food"><h3>Sed ultricies dui</h3><p>$94</p></div>
+            <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/08.jpg" alt="Food"><h3>Donec porta consequat</h3><p>$15</p></div>
+        </section>
+        <section class="info">
+            <div class="text-box">
+                <h3>Maecenas nulla neque</h3>
+                <p>Redistributing this template as a downloadable ZIP file on any template collection site is strictly prohibited.</p>
+                <button>Read More</button>
+            </div>
+            <img src="https://templatemo.com/templates/templatemo_539_simple_house/img/img-01.jpg" alt="Avocado">
+        </section>
+    </main>
+    <footer>
+        <p>Copyright &copy; 2020 Simple House | Design: TemplateMo</p>
+    </footer>
+</body>
+</html>

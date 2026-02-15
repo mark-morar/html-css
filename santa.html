@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Santa Island – Mini Jocuri de Crăciun</title>
+    <link rel="stylesheet" href="santa.css">
+</head>
+<body>
+
+<div id="snow-container"></div>
+
+<div class="lights"></div>
+
+<h1 class="titlu">🎅 Bine ai venit pe Insula lui Moș Crăciun! 🎄</h1>
+<p class="subtitlu">Alege unul dintre jocurile magice!</p>
+
+<div class="jocuri">
+    <a href="joc1.html" class="joc">🎁 Prinde Cadourile </a>
+    <a href="joc2.html" class="joc">🎄 Aruncă Globuri</a>
+    <a href="joc3.html" class="joc">⛄ Cutii De Crăciun.</a>
+    <a href="joc4.html" class="joc">🎄 Loteria Crăciun 🎄</a>
+</div>
+
+<button id="exitBtn" class="exit-btn">⏹️ Ieșire</button>
+
+<script src="script.js"></script>
+<script>
+    const exitBtn = document.getElementById('exitBtn');
+    exitBtn.addEventListener('click', () => {
+        window.location.href = 'index.html'; 
+    });
+</script>
+</body>
+</html>

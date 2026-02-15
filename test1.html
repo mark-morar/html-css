@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f9f9f9;
+            margin: 40px;
+        }
+        .faq-container {
+            max-width: 600px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        }
+        .faq-header {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .faq-item {
+            border: 1px solid #ccc;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        .faq-question {
+            background: #f1f1f1;
+            padding: 15px;
+            cursor: pointer;
+            text-align: left;
+            font-weight: bold;
+        }
+        .faq-answer {
+            display: none;
+            padding: 15px;
+            text-align: left;
+            background: #fff;
+        }
+        .faq-item:target .faq-answer {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="faq-container">
+        <div class="faq-header">FAQs</div>
+        <p>This section comes with Accordion tabs for different questions and answers about Simple House HTML CSS template. Thank you. #666</p>
+        
+        <div class="faq-item" id="faq1">
+            <a href="#faq1" class="faq-question">1. Fusce eu lorem et dui #09C maximus varius?</a>
+            <div class="faq-answer">#666 Duis blandit purus vel nenenatis rutrum...</div>
+        </div>
+        
+        <div class="faq-item" id="faq2">
+            <a href="#faq2" class="faq-question">2. Vestibulum #999 ante ipsum primis in faucibus orci?</a>
+            <div class="faq-answer">Mauris euismod odio at commodo rhoncus...</div>
+        </div>
+        
+        <div class="faq-item" id="faq3">
+            <a href="#faq3" class="faq-question">3. Can I redistribute this template as a ZIP file?</a>
+            <div class="faq-answer">Redistributing this template as a downloadable ZIP file...</div>
+        </div>
+        
+        <div class="faq-item" id="faq4">
+            <a href="#faq4" class="faq-question">4. Ut ac erat sit amet neque efficitur faucibus et in lectus?</a>
+            <div class="faq-answer">Vivamus viverra pretium ultricies...</div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    <style>
+
+        li{
+            margin: 10px;
+        }
+
+
+        .img-fluid{
+            height: 150px;
+            width: 300px;
+        }
+
+        .img-fluid1{
+            height:200px;
+            width:180px;
+            transition: 1s ease-in-out;
+        }
+
+        .img-fluid1:hover{
+            transform: scale(1.1);
+            box-shadow: -10px 15px 15px rgb(77, 77, 77);
+        }
+    </style>
+</head>
+<body>
+    
+    
+     <header class="bg-danger text-white py-3">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-md-6 text-center text-md-start">
+                    <h1>Логотип</h1>
+                </div>
+                <div class="col-12 col-md-6 text-center text-md-end">
+                    <nav>
+                        <ul class="list-unstyled d-md-flex justify-content-end gap-10">
+                            <li><a href="#about" class="text-white">Про нас</a></li>
+                            <li><a href="#services" class="text-white">Послуги</a></li>
+                            <li><a href="#reviews" class="text-white">Відгуки</a></li>
+                            <li><a href="#gallery" class="text-white">Галерея</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <main class="container my-4">
+        <section id="about" class="row align-items-center mb-4">
+            <div class="col-12 col-md-6 col-lg-4">
+                <img src="https://images.pexels.com/photos/269077/pexels-photo-269077.jpeg" alt="Про нас" class="img-fluid">
+            </div>
+            <div class="col-12 col-md-6 col-lg-8">
+                <p>Опис про компанію...</p>
+            </div>
+        </section>
+        
+       
+        <section id="services" class="row text-center mb-4">
+            <div class="col-12 col-md-6 col-lg-4 mb-3">
+                <div class="card p-3">
+                    <h3>Послуга 1</h3>
+                    <p>Опис послуги...</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 mb-3">
+                <div class="card p-3">
+                    <h3>Послуга 2</h3>
+                    <p>Опис послуги...</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 mb-3">
+                <div class="card p-3">
+                    <h3>Послуга 3</h3>
+                    <p>Опис послуги...</p>
+                </div>
+            </div>
+        </section>
+        
+        
+        <section id="reviews" class="row text-center mb-4">
+            <div class="col-12 col-md-6 col-lg-3 mb-3"><div class="p-3 border">Відгук 1</div></div>
+            <div class="col-12 col-md-6 col-lg-3 mb-3"><div class="p-3 border">Відгук 2</div></div>
+            <div class="col-12 col-md-6 col-lg-3 mb-3"><div class="p-3 border">Відгук 3</div></div>
+            <div class="col-12 col-md-6 col-lg-3 mb-3"><div class="p-3 border">Відгук 4</div></div>
+        </section>
+    </main>
+    
+    
+    <section id="gallery" class="container my-4">
+        <div class="row">
+            <div class="col-6 col-md-4 col-lg-2 mb-3"><img src="https://www.shutterstock.com/image-photo/modern-empty-meeting-room-big-600nw-2104457984.jpg" class="img-fluid1"></div>
+            <div class="col-6 col-md-4 col-lg-2 mb-3"><img src="https://www.shutterstock.com/shutterstock/videos/1019389615/thumb/2.jpg?ip=x480" class="img-fluid1"></div>
+            <div class="col-6 col-md-4 col-lg-2 mb-3"><img src="https://img.freepik.com/free-photo/3d-rendering-business-meeting-working-room-office-building_105762-1972.jpg" class="img-fluid1"></div>
+            <div class="col-6 col-md-4 col-lg-2 mb-3"><img src="https://media.gettyimages.com/id/1591225732/photo/modern-open-plan-office-space-with-tables-office-chairs-creeper-plants-and-manager-room.jpg?s=612x612&w=gi&k=20&c=mdmZR9H4SLh_hBuUlQ37VEaBn52vuWLjPp0_SkWWMNM=" class="img-fluid1"></div>
+            <div class="col-6 col-md-4 col-lg-2 mb-3"><img src="https://media.gettyimages.com/id/1573783235/photo/outside-view-of-modern-office-space-with-office-desks-chairs-and-plants.jpg?s=612x612&w=gi&k=20&c=BRIgOeLSqhJSnA1nKkBEdv2-e43OVkS_hlKr_ApfgPk=" class="img-fluid1"></div>
+            <div class="col-6 col-md-4 col-lg-2 mb-3"><img src="https://media.gettyimages.com/id/1433127469/photo/modern-open-plan-office-space-interior.jpg?s=612x612&w=gi&k=20&c=bv1x0T2MvWejobk3YD6pY469r9k9-z2M1F35K54Is4o=" class="img-fluid1"></div>
+        </div>
+    </section>
+    
+    
+    <footer class="bg-danger text-white py-4">
+        <div class="container">
+            <div class="row text-center text-md-start">
+                <div class="col-12 col-md-4 mb-3">
+                    <h5>Контакти</h5>
+                    <p>Адреса, телефон...</p>
+                </div>
+                <div class="col-12 col-md-4 mb-3">
+                    <h5>Швидкі посилання</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white">Головна</a></li>
+                        <li><a href="#" class="text-white">Про нас</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4 mb-3">
+                    <h5>Соцмережі</h5>
+                    <p>Посилання на соцмережі...</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+</body>
+</html>

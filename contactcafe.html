@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+         body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+          }
+
+          header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-image: url(https://t3.ftcdn.net/jpg/02/69/01/66/360_F_269016655_I1w1sr0w5xqR4M6uaWbKcqEDK6v0zPr8.jpg);
+            background-repeat: no-repeat;
+            background-size: 100% ;
+            color: white;
+            height:700px;
+            width: 100%;
+        }
+
+          .logo {
+            font-size: 20px;
+            font-weight: bold;
+            padding-top: 500px;
+            width: 400px;
+            margin-right: -500px;
+        }
+
+
+        nav a{
+            font-size: 30px;
+            gap:10px;
+        }
+
+        nav{
+            margin-left: 60%;
+            padding-top:500px;
+            margin-right: 60px;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .container {
+        width: 100%;
+        margin: auto;
+    }
+
+    .p1 {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin:30px 25%;
+   color: #707070;
+   font-size: 20px;
+}
+
+    #about h1{
+        text-align: center;
+        margin: 30px;
+        color: #545353;
+    }
+
+    .register form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.register input{
+    margin: 10px 250px 20px 10px;
+    padding: 15px;
+    border-left:none;
+    border-right: none;
+    border-top: none;
+    width: 600px;
+    text-align: left;
+    font-size: 30px;
+    border-bottom: 1px solid rgb(137, 136, 136);
+}
+
+
+.register-text{
+    text-align: left;
+    margin-right: 200px;
+}
+
+.register-text h1{
+    color: #5c9b60;
+    font: bold;
+    font-size: 40px;
+}
+
+.register-text p{
+    font-size: 20px;
+}
+
+.register-text a{
+    font-size: 20px;
+}
+
+.register-text img{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-right:20px;
+}
+
+.img{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-right:20px;
+    display: flex;
+    transition: 1s ease-in-out;
+}
+
+.img img:hover{
+    background-color: #707070;
+    border-radius: 10%;
+}
+
+#register-form{
+    display: flex;
+    justify-content: space-around;
+}
+
+.register textarea{
+width: 600px;
+height: 150px;
+text-align: left;
+border-top: none;
+border-left:none;
+border-right:none;
+margin: 10px 250px 20px 10px;
+border-bottom: 1px solid rgb(137, 136, 136);
+padding:15px;
+font-size: 30px;
+
+}
+
+.register{
+    margin-left: 30px;
+}
+
+form button{
+    height: 50px;
+    width:130px;
+    background-color: #6ab76f;
+    border: none;
+    color: aliceblue;
+    margin-left: 270px;
+    margin-top: 20px;
+    font-size: 20px;
+    font:bold;
+    cursor: pointer;
+}
+
+#map{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+@media (max-width: 1024px) {
+    header {
+        text-align: center;
+        padding: 40px 10px;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    #register-form {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .p1 {
+        max-width: 90%;
+    }
+    .register input, .register textarea {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav ul {
+        flex-direction: column;
+    }
+    .p1 {
+        font-size: 18px;
+    }
+    form button {
+        width: 100%;
+    }
+}
+
+
+    </style>
+</head>
+<body>
+<header>
+    <div class="logo"><h1>Simple House</h1></div>
+    <nav>
+        <ul>
+            <li><a href="test.html">Home</a></li>
+            <li><a href="aboutcafe.html">About</a></li>
+            <li><a href="contactcafe.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section id="about">
+        <div class="container">
+            <h1>Contact Page</h1>
+            <p class="p1">Our directory includes the best establishments in the country, thematic locations, online stores selling tea and coffee. The resource was created with the aim of developing the industry and providing comfort in finding establishments throughout Ukraine.</p>
+        </div>
+    </section>
+
+<section id="register-form">
+    <div class="register">
+        <form>
+            <input type="text" id="name" name="name" placeholder="Enter your name">
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+            <textarea id="comment" name="comment" rows="4" placeholder="Message"></textarea>
+            <div><button type="submit">SEND</button></div>
+        </form>
+    </div>
+<div class="register-text">
+    <h1>Our Address</h1>
+    <p>180 Orci varius natoque penatibus et <br><br> magnis dis parturient montes, nascetur <br><br>ridiculus mus 10550</p>
+    <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiRuR2wZ2gENWmXPYlYj8LJ0dvUhEgFKlOIA&s" alt=""><a>080-090-0110</a></div>
+    <div><img src="https://cdn-icons-png.flaticon.com/256/11391/11391796.png" alt=""><a> info@company.co</a></div>
+    <div class="img"><img src="https://img.icons8.com/m_rounded/512/facebook-new.png"  alt=""> <img src="https://cdn-icons-png.flaticon.com/512/733/733635.png" alt=""><img src="https://img.icons8.com/?size=512&id=85154&format=png" alt=""> </div>
+</div>
+</section>
+<section id="map">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d40647.625943417916!2d30.4498452486328!3d50.450848699999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce51b8d58cf5%3A0x5e79985bcee0ac28!2z0KHRltGC0ZYt0LrQsNGE0LU!5e0!3m2!1sru!2sua!4v1743671200827!5m2!1sru!2sua" width="90%" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</section>
+</main>
+
+
+<footer class="bg-dark text-white py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <h5>Contacts</h5>
+                <p>Email: example@mail.com</p>
+                <p>Тел: +380 12 345 67 89</p>
+            </div>
+            <div class="col-md-4">
+                <h5>Mesengers</h5>
+                <p><a href="#" class="text-white">Facebook</a></p>
+                <p><a href="#" class="text-white">Instagram</a></p>
+            </div>
+            <div class="col-md-4">
+                <h5>Public initiative
+                    © 2017-2025 TM "YO"</h5>
+                <p><a href="#" class="text-white"></a>For questions about advertising placement, accommodation facilities and other types of services, as well as cooperation issues, please contact us at a time convenient for you.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+</body>
+</html>

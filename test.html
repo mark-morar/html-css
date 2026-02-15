@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+          }
+
+          header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-image: url(https://t3.ftcdn.net/jpg/02/69/01/66/360_F_269016655_I1w1sr0w5xqR4M6uaWbKcqEDK6v0zPr8.jpg);
+            background-repeat: no-repeat;
+            background-size: 100% ;
+            color: white;
+            height:700px;
+           
+        }
+
+          .logo {
+            font-size: 20px;
+            font-weight: bold;
+            padding-top: 500px;
+            width: 400px;
+            margin-right: -500px;
+        }
+
+
+        nav a{
+            font-size: 30px;
+            gap:10px;
+        }
+
+        nav{
+            margin-left: 60%;
+            padding-top:500px;
+            margin-right: 60px;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .our-cafe h1{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgb(138, 139, 139);
+        }
+
+        .our-cafe p{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: rgb(138, 139, 139);
+            margin-left: 300px;
+            margin-right: 300px;
+            
+        }
+
+        .our-cafe{
+            display: flex;
+            flex-direction: column;
+            margin-top: 60px;
+        }
+
+        .items {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+            align-items: center;
+            justify-content: center;
+            margin-left: 100px;
+            margin-top: 60px;
+        }
+
+        .item {
+            margin: 5px;
+            width: 200px;
+            
+        }
+        .item img {
+            height: 300px;
+            width: 300px;
+            border-radius: 10px;
+            transition: 1s ease-in-out;
+        }
+
+        .item img:hover{
+            transform: scale(1.1);
+            box-shadow: -5px 10px 15px#595959;
+        }
+
+        .item p{
+            text-align: left;
+            color: #167819;
+            margin: 10px;
+        }
+
+        .item h4{
+            text-align: left;
+            color:#164478;
+            width:300px;
+            margin: 10px;
+        }
+
+        .titel{
+            text-align: center;
+            color:  rgb(101, 102, 102);
+            margin: 10px;
+        }
+
+        .drink img{
+            height: 300px;
+            width: 300px;
+            border-radius: 10px;
+            transition: 1s ease-in-out;
+            margin: 10px;
+        }
+
+        .drink img:hover{
+            transform: scale(1.1);
+            box-shadow: -5px 10px 15px#99670a;
+        }
+
+        .drink p{
+            text-align: left;
+            color: #167819;
+            margin-left: 30px;
+        }
+
+        .drink h4{
+            text-align: left;
+            color:#624a09;
+            width:300px;
+            margin-left: 30px;
+        }
+
+        #info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px;
+            background: #eee;
+        }
+
+        #info img{
+            height: 300px;
+            width:600px;
+        }
+
+        .text-box {
+            max-width: 400px;
+            text-align: left;
+            margin-right: 20px;
+        }
+
+        button{
+            border: 3px solid #a0a0a0;
+            border-radius: 10px;
+            height: 40px;
+            width: 120px;
+        }
+
+
+        @media (max-width: 1024px) {
+    header {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+        padding: 50px 20px;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .items, #info {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .items {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+    .item img, .drink img {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        flex-direction: column;
+    }
+    .items {
+        grid-template-columns: 1fr;
+    }
+    .item img, .drink img {
+        width: 100%;
+        height: auto;
+    }
+}
+    </style>
+</head>
+<body>
+<header>
+    <div class="logo"><h1>Simple House</h1></div>
+    <nav>
+        <ul>
+            <li><a href="test.html">Home</a></li>
+            <li><a href="aboutcafe.html">About</a></li>
+            <li><a href="contactcafe.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+<section id="About-cafe">
+    <div class="our-cafe">
+        <h1>Welcome to City Cafe</h1>
+        <p>Our coffee shop is a place where we adhere to both classic and modern coffee traditions. We believe that coffee is not just a drink, but a true art, and we do everything we can to make your stay in "Coffee City" the best.</p>
+    </div>
+</section>
+<section id="menu">
+<h1 class="titel">Menu</h1>
+<div class="items">
+    <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/01.jpg" alt="Food"><h4>Fusce dictum finibus</h4><p>$45 / $55</p></div>
+    <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/02.jpg" alt="Food"><h4>Aliquam sagittis</h4><p>$65 / $70</p></div>
+    <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/03.jpg" alt="Food"><h4>Sed varius turpis</h4><p>$30.50</p></div>
+    <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/04.jpg" alt="Food"><h4>Aliquam sagittis</h4><p>$25.50</p></div>
+    <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/05.jpg" alt="Food"><h4>Maecenas eget justo</h4><p>$80.25</p></div>
+    <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/06.jpg" alt="Food"><h4>Quisque et felis eros</h4><p>$20 / $40 / $60</p></div>
+    <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/07.jpg" alt="Food"><h4>Sed ultricies dui</h4><p>$94</p></div>
+    <div class="item"><img src="https://templatemo.com/templates/templatemo_539_simple_house/img/gallery/08.jpg" alt="Food"><h4>Donec porta consequat</h4><p>$15</p></div>
+</div>
+</section>
+
+<section id="drinks">
+<h1 class="titel">DRINKS</h1>
+<div class="items">
+    <div class="drink"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj3KQ8pnNYIznKp8xjiM8rYCo2ITmr5hx2mH8xZLEzhmXxg0bsZi8DTv3JkEkKx0PZTi8&usqp=CAU" alt=""><h4>Late</h4><p>10$</p></div>
+    <div class="drink"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWbr01midEw7CR4RUNSKLiZGFWskKk7OlgnQ&s" alt=""><h4>Exspreco</h4><p>15$</p></div>
+    <div class="drink"><img src="https://images.ctfassets.net/0e6jqcgsrcye/53teNK4AvvmFIkFLtEJSEx/4d3751dcad227c87b3cf6bda955b1649/Cafe_au_lait.jpg" alt=""><h4>Capuchino</h4><p>20$</p></div>
+    <div class="drink"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQf6tsBs2aX9bMFDlS9YpmEE2r1Y6Rfugt8w&s" alt=""><h4>Raf</h4><p>15$</p></div>
+    <div class="drink"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS9pRUmZVElX3VgQJNJ-K1X1Dxw-T1UxjuEw&s" alt=""><h4>Ice Late</h4><p>25$</p></div>
+    <div class="drink"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBK4sH4yCIKpBng43WIUN5xbJIS2Rq2fftwg&s" alt=""><h4>Makiato</h4><p>20$</p></div>
+    <div class="drink"><img src="https://coffee-time.com.ua/wp-content/uploads/2020/03/raf-coffee-coffee-steamed-with-cream-HNHK8DY-min.jpg" alt=""><h4>Chocolate</h4><p>5$</p></div>
+    <div class="drink"><img src="https://raivbel.by/upload/iblock/f6d/su88jq0w9avt2yidmv2y311c2cl2cu26.jpg" alt=""><h4>Hot chocolate</h4><p>15$</p></div>
+</div>
+</section>
+
+<section id="info">
+    <div class="text-box">
+        <h3>Maecenas nulla neque</h3>
+        <p>Conveniently located, our coffee shop has become a real place to spend some quiet time with your favorite coffee drink. We pay special attention to the quality of coffee, so you will always enjoy real coffee quality in every cup of coffee.</p>
+        <button>Read More</button>
+    </div>
+    <img src="https://cdn.pixabay.com/photo/2019/09/12/18/29/street-cafe-4472312_1280.jpg" alt="">
+</section>
+</main>
+
+<footer class="bg-dark text-white py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <h5>Contacts</h5>
+                <p>Email: example@mail.com</p>
+                <p>Тел: +380 12 345 67 89</p>
+            </div>
+            <div class="col-md-4">
+                <h5>Mesengers</h5>
+                <p><a href="#" class="text-white">Facebook</a></p>
+                <p><a href="#" class="text-white">Instagram</a></p>
+            </div>
+            <div class="col-md-4">
+                <h5>Public initiative
+                    © 2017-2025 TM "YO"</h5>
+                <p><a href="#" class="text-white"></a>For questions about advertising placement, accommodation facilities and other types of services, as well as cooperation issues, please contact us at a time convenient for you.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+</body>
+</html>
